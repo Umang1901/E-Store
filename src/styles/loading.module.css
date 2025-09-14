@@ -1,0 +1,142 @@
+
+
+
+  /* --- Splash Screen --- */
+  .splashScreen {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, var(--darker) 0%, var(--dark) 50%, #15326b 100%);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    color: white;
+    font-size: 1.5rem;
+    font-weight: 600;
+    opacity: 1;
+    transition: opacity 1s ease-out;
+    /*place-content:"center";*/
+  }
+
+  .splashScreen.hidden {
+    opacity: 0;
+    pointer-events: none; /* Make it unclickable when hidden */
+    visibility: hidden;
+    transition:2s opacity ease-in-out;
+    transition-duration: 0.5s;
+  transition-delay: 3s;
+  }
+
+.splashLogo {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+    border-radius: 20px;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 36px;
+    box-shadow: 0 12px 24px rgba(99, 102, 241, 0.4);
+    margin-bottom: 20px;
+    animation: bounceIn 1s ease-out; /* Initial logo animation */
+  }
+
+  @keyframes bounceIn{
+    0%{transform: translateY(0em) scale(1);}
+    33%{transform: translateY(-3em) scale(1.5);}
+    66%{transform: translateY(0em) scale(1);}
+    99%{transform: translateY(-3em) scale(1.2);}
+    132%{transform: translateY(0em) scale(1);}
+    
+  }
+
+  .splashTextContainer {
+    height: 1.5em; /* Ensure consistent height during typing animation */
+    overflow: hidden;
+  }
+
+  .splashText {
+    display: inline-block; /* Required for typing animation on dynamically changing text */
+    overflow: hidden; /* Ensures text typing animation works */
+    white-space: nowrap;
+    border-right: .15em solid var(--primary); /* The caret */
+    animation: typing 2s steps(22, end) alternate infinite, blink-caret .75s step-end infinite alternate;
+    animation-fill-mode: forwards; /* Keep the last frame of animation */
+    animation-duration:2s;
+    
+  }
+  
+  /* Typing animation */
+  @keyframes typing {
+    from { width: 0;  }
+    to { width: 100%; }
+  }
+
+  /* Blink caret animation */
+  @keyframes blink-caret {
+    from, to { border-color: transparent }
+    50% { border-color: var(--primary); }
+  }
+
+/*  .splash-spinner {*/
+/*    margin-top: 20px;*/
+/*    font-size: 1.2rem;*/
+/*    color: rgba(255, 255, 255, 0.7);*/
+/*    animation: spin 2s linear infinite alternate;*/
+/*  }*/
+  
+  /* The Spin Animation Keyframes */
+/*@keyframes spin {*/
+/*    0% { transform: rotate(0deg); }*/
+/*    100% { transform: rotate(360deg); }*/
+/*}*/
+  
+  
+  
+  .loader{ 
+      position:absolute;
+      width:3rem;
+      height:3rem;
+      margin-top:0em;
+      border: .4rem solid yellow;
+      border-left-color:transparent;
+      border-right-color:transparent;
+      background-color:transparent;
+      box-shadow: 0px 9px 57px 15px rgba(0,244,107,0.9) ;
+-webkit-box-shadow: 0px 9px 57px 15px rgba(0,244,107,0.9) inset;
+-moz-box-shadow: 0px 9px 57px 15px rgba(0,244,107,0.9) ;
+        border-radius:50%;
+      animation: .3s ease infinite alternate-reverse spinner;
+      animation-duration:4s;
+  }
+  .loader1{
+      position:absolute;
+      width:3rem;
+      height:3rem;
+      z-index:10001;
+      border: .4rem solid blue;
+      border-left-color:transparent;
+      border-right-color:transparent;
+      background-color:transparent;
+      box-shadow: 0px 9px 57px 15px rgba(62,1,255,0.9) ;
+-webkit-box-shadow: 0px 9px 57px 15px rgba(62,1,255,0.9) inset;
+-moz-box-shadow: 0px 9px 57px 15px rgba(62,1,255,0.9) ;
+      border-radius:50%;
+      animation: 1.8s ease infinite alternate-reverse spinner1;
+      animation-duration:4s;
+  }
+  
+  @keyframes spinner{
+      from {transform: rotate(0deg) scale(.5)}
+      to {transform: rotate(2turn) scale(1.6)}
+  }
+  @keyframes spinner1{
+      from {transform: rotate(180deg) scale(.36)}
+      to {transform: rotate(-2turn) scale(1.2)}
+  }

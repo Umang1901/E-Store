@@ -3,24 +3,21 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+
+  --primary: #6366f1; /* Indigo 500 */
+  --primary-dark: #4f46e5; /* Indigo 600 */
+  --secondary: #10b981; /* Emerald 500 */
+  --dark: #071028; /* Dark Blue */
+  --darker: #050a1c; /* Even Darker Blue */
+  --light: #f8fafc; /* Slate 50 */
+  --red-error: #ef4444; /* Red 500 */
+  --red-error-light: #f87171; /* Red 400 */
+  --red-error-bg: rgba(239, 68, 68, 0.15);
+  --green-success: #10b981; /* Emerald 500 */
+  --green-success-light: #34d399; /* Emerald 400 */
+  --green-success-bg: rgba(16, 185, 129, 0.15);
+  --border-color-light: rgba(255, 255, 255, 0.1);
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
-}
+footer{  margin-top: 2rem;}
